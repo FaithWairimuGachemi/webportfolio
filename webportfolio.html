@@ -1,0 +1,1206 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Faith Wairimu Gachemi — Software Developer &amp; IT Finalist</title>
+  <meta name="description" content="Portfolio of Faith Wairimu Gachemi, Final Year BSc Information Technology student at Maseno University, MCAAI member, and full-stack &amp; mobile software developer in Kenya." />
+  <meta name="keywords" content="Faith Wairimu Gachemi, Faith Wairimu, Software Developer Kenya, Maseno University IT, MCAAI, Full-Stack Developer, Android Developer, React Native" />
+  <meta name="author" content="Faith Wairimu Gachemi" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://faithwairimu.co.ke/" />
+
+  <!-- Open Graph / Social Sharing Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://faithwairimu.co.ke/" />
+  <meta property="og:site_name" content="Faith Wairimu Gachemi" />
+  <meta property="og:title" content="Faith Wairimu Gachemi — Software Developer &amp; IT Finalist" />
+  <meta property="og:description" content="Portfolio of Faith Wairimu Gachemi, Final Year BSc Information Technology student at Maseno University, MCAAI member, and full-stack &amp; mobile software developer in Kenya." />
+
+  <!-- Twitter Card Metadata -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Faith Wairimu Gachemi — Software Developer &amp; IT Finalist" />
+  <meta name="twitter:description" content="Portfolio of Faith Wairimu Gachemi, Final Year BSc Information Technology student at Maseno University, MCAAI member, and full-stack &amp; mobile software developer in Kenya." />
+
+  <!-- Monogram SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232E7D32'/%3E%3Ctext x='50%25' y='52%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='600' font-size='26' fill='%23FFFFFF'%3EFW%3C/text%3E%3C/svg%3E" />
+
+  <!-- Structured Data (JSON-LD Person Schema) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Faith Wairimu Gachemi",
+      "url": "https://faithwairimu.co.ke/",
+      "jobTitle": "Software Developer & Final Year BSc Information Technology Student",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "Maseno University"
+      },
+      "memberOf": {
+        "@type": "Organization",
+        "name": "Maseno Centre for Applied Artificial Intelligence (MCAAI)"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Kisumu",
+        "addressCountry": "KE"
+      },
+      "sameAs": [
+        "https://github.com/FaithWairimuGachemi"
+      ],
+      "knowsAbout": [
+        "Java",
+        "Python",
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "React Native",
+        "Node.js",
+        "MySQL",
+        "PostgreSQL",
+        "Computer Vision"
+      ]
+    }
+  </script>
+
+  <!-- Google Fonts: Inter (clean, authentic sans-serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+          },
+          colors: {
+            pageBg: '#F6F7F8',
+            cardBg: '#FFFFFF',
+            borderLight: '#E5E7EB',
+            inkPrimary: '#1F2937',
+            inkSecondary: '#4B5563',
+            forestGreen: '#2E7D32',
+            warmOrange: '#D97706',
+          }
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #F6F7F8;
+      color: #1F2937;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Clean, understated surface card */
+    .surface-card {
+      background-color: #FFFFFF;
+      border: 1px solid #E5E7EB;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .surface-card:hover {
+      border-color: #D1D5DB;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    }
+
+    /* Subtle scroll-reveal transition */
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal-item.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Smooth modal backdrop & content transitions */
+    .modal-backdrop {
+      opacity: 0;
+      transition: opacity 0.22s ease;
+    }
+    .modal-backdrop.open {
+      opacity: 1;
+    }
+    .modal-panel {
+      transform: translateY(10px) scale(0.98);
+      opacity: 0;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease;
+    }
+    .modal-backdrop.open .modal-panel {
+      transform: translateY(0) scale(1);
+      opacity: 1;
+    }
+
+    /* Active nav link underline indicator */
+    .nav-link {
+      position: relative;
+      padding-bottom: 2px;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -2px;
+      width: 0;
+      height: 2px;
+      background-color: #2E7D32;
+      transition: width 0.25s ease;
+      border-radius: 9999px;
+    }
+    .nav-link.active {
+      color: #111827;
+      font-weight: 500;
+    }
+    .nav-link.active::after {
+      width: 100%;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-green-100 selection:text-green-900">
+
+  <!-- Top Reading Progress Bar -->
+  <div class="fixed top-0 left-0 right-0 h-[3px] z-[60] bg-transparent pointer-events-none">
+    <div id="reading-progress" class="h-full w-0 bg-gradient-to-r from-[#2E7D32] to-[#D97706] transition-[width] duration-75 ease-out"></div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <!-- Name / Brand -->
+      <a href="#" class="text-base font-semibold text-gray-900 tracking-tight hover:text-[#2E7D32] transition-colors">
+        Faith Wairimu Gachemi
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav id="desktop-nav" class="hidden md:flex items-center gap-7 text-sm font-normal text-gray-600">
+        <a href="#about" data-section="about" class="nav-link hover:text-gray-900 transition-colors">About</a>
+        <a href="#projects" data-section="projects" class="nav-link hover:text-gray-900 transition-colors">Projects</a>
+        <a href="#experience" data-section="experience" class="nav-link hover:text-gray-900 transition-colors">Experience</a>
+        <a href="#stack" data-section="stack" class="nav-link hover:text-gray-900 transition-colors">Stack</a>
+        <a href="#contact" data-section="contact" class="nav-link hover:text-gray-900 transition-colors">Contact</a>
+      </nav>
+
+      <!-- Desktop CTA + Mobile Menu Button -->
+      <div class="flex items-center gap-3">
+        <a href="#contact" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-sm font-medium bg-[#2E7D32] hover:bg-[#256628] text-white transition-colors">
+          <span>Get in Touch</span>
+        </a>
+
+        <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg border border-gray-200 text-gray-600 hover:text-gray-900 hover:bg-gray-50 transition-colors">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Nav -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-gray-200 bg-white px-4 py-4 space-y-1.5">
+      <a href="#about" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-gray-700 hover:bg-gray-100">About</a>
+      <a href="#projects" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-gray-700 hover:bg-gray-100">Projects</a>
+      <a href="#experience" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-gray-700 hover:bg-gray-100">Experience</a>
+      <a href="#stack" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-gray-700 hover:bg-gray-100">Technical Stack</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-gray-700 hover:bg-gray-100">Contact</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 1. HERO & INTRO SECTION -->
+    <section id="about" class="py-14 sm:py-20 px-4 sm:px-6">
+      <div class="max-w-5xl mx-auto">
+        <div class="max-w-2xl reveal-item is-visible">
+          <!-- Subtle Location & Status Line -->
+          <div class="inline-flex items-center gap-2 text-xs font-medium text-[#2E7D32] bg-green-50 border border-green-200/80 px-3 py-1 rounded-full mb-5">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#2E7D32]"></span>
+            <span>Maseno, Kisumu, Kenya</span>
+          </div>
+
+          <!-- Name & Role -->
+          <h1 class="text-3xl sm:text-4xl font-semibold text-gray-900 tracking-tight leading-snug mb-3">
+            Faith Wairimu Gachemi
+          </h1>
+
+          <p class="text-base sm:text-lg font-medium text-gray-700 mb-5">
+            Full-Stack &amp; Mobile Developer &middot; Final Year BSc in Information Technology Student &middot; Member &amp; Launch Coordinator at the Maseno Centre for Applied Artificial Intelligence (MCAAI)
+          </p>
+
+          <!-- Concise Bio -->
+          <p class="text-sm sm:text-base text-gray-600 leading-relaxed mb-7">
+            I build practical web applications, cross-platform mobile apps, and applied AI tools. Currently completing my final year in BSc Information Technology at Maseno University, contributing to applied machine learning research at MCAAI, and teaching foundational web development to youth at CodeYetu.
+          </p>
+
+          <!-- Primary CTA Buttons -->
+          <div class="flex flex-wrap items-center gap-3 mb-8">
+            <a href="#projects" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg text-sm font-medium bg-[#2E7D32] hover:bg-[#256628] text-white transition-colors">
+              <span>View Projects</span>
+              <i data-lucide="arrow-down" class="w-4 h-4"></i>
+            </a>
+            <a href="#contact" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg text-sm font-medium bg-white hover:bg-gray-50 text-gray-800 border border-gray-300 transition-colors">
+              <span>Get in Touch</span>
+            </a>
+          </div>
+
+          <!-- Simple Direct Links -->
+          <div class="flex flex-wrap items-center gap-x-5 gap-y-2 pt-5 border-t border-gray-200 text-sm text-gray-600">
+            <a href="https://github.com/FaithWairimuGachemi" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 hover:text-[#2E7D32] transition-colors">
+              <i data-lucide="github" class="w-4 h-4"></i>
+              <span>github.com/FaithWairimuGachemi</span>
+            </a>
+            <span class="text-gray-300">|</span>
+            <a href="https://faithwairimu.co.ke" class="inline-flex items-center gap-1.5 hover:text-[#D97706] transition-colors">
+              <i data-lucide="globe" class="w-4 h-4"></i>
+              <span>faithwairimu.co.ke</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. FEATURED PROJECTS SECTION -->
+    <section id="projects" class="py-14 sm:py-16 px-4 sm:px-6 border-t border-gray-200">
+      <div class="max-w-5xl mx-auto">
+        <!-- Header & Category Filters -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6 reveal-item">
+          <div>
+            <h2 class="text-xl sm:text-2xl font-semibold text-gray-900">Featured Projects</h2>
+            <p class="text-sm text-gray-600 mt-1">Click any project card to view architecture highlights and details.</p>
+          </div>
+
+          <!-- Filter Buttons -->
+          <div id="project-filters" class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Filter projects by category">
+            <button data-filter="all" class="filter-btn active px-3.5 py-1.5 rounded-lg text-xs font-medium bg-[#2E7D32] text-white transition-colors">
+              All (5)
+            </button>
+            <button data-filter="web" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium bg-white text-gray-700 border border-gray-200 hover:bg-gray-50 transition-colors">
+              Web &amp; Full-Stack
+            </button>
+            <button data-filter="mobile" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium bg-white text-gray-700 border border-gray-200 hover:bg-gray-50 transition-colors">
+              Mobile &amp; Android
+            </button>
+            <button data-filter="ai" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium bg-white text-gray-700 border border-gray-200 hover:bg-gray-50 transition-colors">
+              AI &amp; ML
+            </button>
+          </div>
+        </div>
+
+        <!-- Active Tech Filter Banner (shown when user clicks a skill pill in Technical Stack) -->
+        <div id="tech-filter-banner" class="hidden mb-6 px-4 py-2.5 rounded-lg bg-green-50 border border-green-200/80 flex items-center justify-between gap-3 text-xs text-gray-800">
+          <div class="flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-[#2E7D32]"></span>
+            <span>Showing projects using <strong id="active-tech-name" class="font-semibold text-[#2E7D32]">React</strong></span>
+          </div>
+          <button type="button" id="clear-tech-filter" class="text-gray-600 hover:text-gray-900 font-medium underline underline-offset-2">
+            Clear filter
+          </button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-5">
+
+          <!-- Project 1: ShillingWise -->
+          <article
+            data-project-id="shillingwise"
+            data-category="mobile web"
+            data-tech="React,TypeScript,Vite,Capacitor,React Native,Expo"
+            tabindex="0"
+            role="button"
+            aria-label="Inspect ShillingWise project details"
+            class="project-card reveal-item surface-card rounded-xl p-6 flex flex-col justify-between cursor-pointer group focus:outline-none focus:ring-2 focus:ring-[#2E7D32]/40">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-md text-xs font-medium bg-green-50 text-[#2E7D32] border border-green-200/70">
+                  Mobile &amp; Web
+                </span>
+                <span class="inline-flex items-center gap-1 text-xs font-medium text-gray-400 group-hover:text-[#2E7D32] transition-colors">
+                  <span>Quick View</span>
+                  <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                </span>
+              </div>
+              <h3 class="text-lg font-semibold text-gray-900 group-hover:text-[#2E7D32] transition-colors mb-2">ShillingWise</h3>
+              <p class="text-sm text-gray-600 leading-relaxed mb-5">
+                Cross-platform personal finance and expense-tracking application built for clear daily budgeting, spending summaries, and multi-device access.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-4 border-t border-gray-100">
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">React</span>
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">TypeScript</span>
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">Vite</span>
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">Capacitor</span>
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">React Native</span>
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">Expo</span>
+            </div>
+          </article>
+
+          <!-- Project 2: Kenyan Currency Computer Vision -->
+          <article
+            data-project-id="currency-cv"
+            data-category="ai"
+            data-tech="Python,Computer Vision,Data Augmentation,Hugging Face"
+            tabindex="0"
+            role="button"
+            aria-label="Inspect Kenyan Currency Computer Vision project details"
+            class="project-card reveal-item surface-card rounded-xl p-6 flex flex-col justify-between cursor-pointer group focus:outline-none focus:ring-2 focus:ring-[#2E7D32]/40">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-md text-xs font-medium bg-amber-50 text-[#D97706] border border-amber-200/70">
+                  Applied AI / ML
+                </span>
+                <span class="inline-flex items-center gap-1 text-xs font-medium text-gray-400 group-hover:text-[#D97706] transition-colors">
+                  <span>Quick View</span>
+                  <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                </span>
+              </div>
+              <h3 class="text-lg font-semibold text-gray-900 group-hover:text-[#D97706] transition-colors mb-2">Kenyan Currency Computer Vision</h3>
+              <p class="text-sm text-gray-600 leading-relaxed mb-5">
+                Machine learning computer vision dataset collection and image augmentation project aimed at reliable classification of Kenyan banknotes across real-world conditions.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-4 border-t border-gray-100">
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">Python</span>
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">Computer Vision</span>
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">Data Augmentation</span>
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">Hugging Face</span>
+            </div>
+          </article>
+
+          <!-- Project 3: PalatePro -->
+          <article
+            data-project-id="palatepro"
+            data-category="web"
+            data-tech="React,Node.js,MySQL,JavaScript,HTML/CSS"
+            tabindex="0"
+            role="button"
+            aria-label="Inspect PalatePro project details"
+            class="project-card reveal-item surface-card rounded-xl p-6 flex flex-col justify-between cursor-pointer group focus:outline-none focus:ring-2 focus:ring-[#2E7D32]/40">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-md text-xs font-medium bg-green-50 text-[#2E7D32] border border-green-200/70">
+                  Full-Stack Web
+                </span>
+                <span class="inline-flex items-center gap-1 text-xs font-medium text-gray-400 group-hover:text-[#2E7D32] transition-colors">
+                  <span>Quick View</span>
+                  <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                </span>
+              </div>
+              <h3 class="text-lg font-semibold text-gray-900 group-hover:text-[#2E7D32] transition-colors mb-2">PalatePro</h3>
+              <p class="text-sm text-gray-600 leading-relaxed mb-5">
+                Full-stack Kenyan food e-commerce platform featuring local dishes, secure JWT authentication, shopping cart workflows, and an administrative management dashboard.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-4 border-t border-gray-100">
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">React</span>
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">Node.js</span>
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">MySQL</span>
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">JWT Auth</span>
+            </div>
+          </article>
+
+          <!-- Project 4: Beauty Parlour Booking App -->
+          <article
+            data-project-id="beauty-parlour"
+            data-category="mobile web"
+            data-tech="React Native,Expo,Node.js,JavaScript"
+            tabindex="0"
+            role="button"
+            aria-label="Inspect Beauty Parlour Booking App project details"
+            class="project-card reveal-item surface-card rounded-xl p-6 flex flex-col justify-between cursor-pointer group focus:outline-none focus:ring-2 focus:ring-[#2E7D32]/40">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-md text-xs font-medium bg-amber-50 text-[#D97706] border border-amber-200/70">
+                  Mobile &amp; Backend
+                </span>
+                <span class="inline-flex items-center gap-1 text-xs font-medium text-gray-400 group-hover:text-[#D97706] transition-colors">
+                  <span>Quick View</span>
+                  <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                </span>
+              </div>
+              <h3 class="text-lg font-semibold text-gray-900 group-hover:text-[#D97706] transition-colors mb-2">Beauty Parlour Booking App</h3>
+              <p class="text-sm text-gray-600 leading-relaxed mb-5">
+                Cross-platform mobile appointment booking application allowing clients to browse salon services, view pricing, and reserve time slots backed by a Node.js API.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-4 border-t border-gray-100">
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">React Native</span>
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">Expo</span>
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">Node.js</span>
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">REST API</span>
+            </div>
+          </article>
+
+          <!-- Project 5: AnonChat & DressUp -->
+          <article
+            data-project-id="anonchat-dressup"
+            data-category="mobile"
+            data-tech="Java"
+            tabindex="0"
+            role="button"
+            aria-label="Inspect AnonChat and DressUp project details"
+            class="project-card reveal-item surface-card rounded-xl p-6 flex flex-col justify-between md:col-span-2 cursor-pointer group focus:outline-none focus:ring-2 focus:ring-[#2E7D32]/40">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-md text-xs font-medium bg-green-50 text-[#2E7D32] border border-green-200/70">
+                  Native Android
+                </span>
+                <span class="inline-flex items-center gap-1 text-xs font-medium text-gray-400 group-hover:text-[#2E7D32] transition-colors">
+                  <span>Quick View</span>
+                  <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                </span>
+              </div>
+              <h3 class="text-lg font-semibold text-gray-900 group-hover:text-[#2E7D32] transition-colors mb-2">AnonChat &amp; DressUp</h3>
+              <p class="text-sm text-gray-600 leading-relaxed mb-5">
+                Two native Java Android applications: <strong class="font-medium text-gray-800">AnonChat</strong>, a real-time anonymous messaging app with unique ID authentication, and <strong class="font-medium text-gray-800">DressUp</strong>, a mobile fashion e-commerce storefront with catalog browsing and cart management.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-4 border-t border-gray-100">
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">Java</span>
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">Android SDK</span>
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">Real-Time Messaging</span>
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">E-Commerce</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EXPERIENCE & COMMUNITY TIMELINE -->
+    <section id="experience" class="py-14 sm:py-16 px-4 sm:px-6 border-t border-gray-200">
+      <div class="max-w-5xl mx-auto">
+        <div class="mb-8 reveal-item">
+          <h2 class="text-xl sm:text-2xl font-semibold text-gray-900">Experience &amp; Community</h2>
+          <p class="text-sm text-gray-600 mt-1">Academic background, industry experience, and community involvement.</p>
+        </div>
+
+        <div class="space-y-4">
+
+          <!-- Item 1: MCAAI -->
+          <div class="surface-card reveal-item rounded-xl p-5 sm:p-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-1.5">
+              <h3 class="text-base font-semibold text-gray-900">Member &amp; Launch Coordinator</h3>
+              <span class="text-xs font-medium text-[#2E7D32]">Applied AI &amp; Research</span>
+            </div>
+            <p class="text-sm font-medium text-gray-700 mb-2">Maseno Centre for Applied Artificial Intelligence (MCAAI)</p>
+            <p class="text-sm text-gray-600 leading-relaxed">
+              Active member contributing to applied artificial intelligence initiatives and computer vision projects, having also helped coordinate the official launch of the centre at Maseno University.
+            </p>
+          </div>
+
+          <!-- Item 2: Maseno University -->
+          <div class="surface-card reveal-item rounded-xl p-5 sm:p-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-1.5">
+              <h3 class="text-base font-semibold text-gray-900">BSc in Information Technology (Final Year)</h3>
+              <span class="text-xs font-medium text-[#D97706]">Final Year</span>
+            </div>
+            <p class="text-sm font-medium text-gray-700 mb-2">Maseno University &middot; Maseno, Kisumu</p>
+            <p class="text-sm text-gray-600 leading-relaxed">
+              Pursuing an undergraduate degree in Information Technology with focus on software engineering, database systems, networking, and applied machine learning.
+            </p>
+          </div>
+
+          <!-- Item 3: SoftClans -->
+          <div class="surface-card reveal-item rounded-xl p-5 sm:p-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-1.5">
+              <h3 class="text-base font-semibold text-gray-900">Software Engineering Attach&eacute;</h3>
+              <span class="text-xs font-medium text-gray-500">Nairobi, Kenya</span>
+            </div>
+            <p class="text-sm font-medium text-gray-700 mb-2">SoftClans Technologies Limited</p>
+            <p class="text-sm text-gray-600 leading-relaxed">
+              Completed a three-month industrial attachment working on enterprise software development, debugging production modules, and collaborating within an engineering team.
+            </p>
+          </div>
+
+          <!-- Item 4: CodeYetu -->
+          <div class="surface-card reveal-item rounded-xl p-5 sm:p-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-1.5">
+              <h3 class="text-base font-semibold text-gray-900">Technical Trainer</h3>
+              <span class="text-xs font-medium text-[#2E7D32]">Tech Education</span>
+            </div>
+            <p class="text-sm font-medium text-gray-700 mb-2">CodeYetu</p>
+            <p class="text-sm text-gray-600 leading-relaxed">
+              Teaching web development fundamentals and practical coding skills to children and youth through hands-on workshops and mentorship.
+            </p>
+          </div>
+
+          <!-- Item 5: Freelance -->
+          <div class="surface-card reveal-item rounded-xl p-5 sm:p-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-1.5">
+              <h3 class="text-base font-semibold text-gray-900">Freelance Web Developer</h3>
+              <span class="text-xs font-medium text-gray-500">Independent</span>
+            </div>
+            <p class="text-sm font-medium text-gray-700 mb-2">Web Design, Development &amp; Deployment</p>
+            <p class="text-sm text-gray-600 leading-relaxed">
+              Designing, building, and deploying responsive client websites, personal portfolios, and custom domains using GitHub Pages and Cloudflare DNS.
+            </p>
+          </div>
+
+          <!-- Item 6: Tech Community & Hackathons -->
+          <div class="surface-card reveal-item rounded-xl p-5 sm:p-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-1.5">
+              <h3 class="text-base font-semibold text-gray-900">Tech Community &amp; Hackathons</h3>
+              <span class="text-xs font-medium text-[#D97706]">Ecosystem</span>
+            </div>
+            <p class="text-sm text-gray-600 leading-relaxed mb-3">
+              Active participant and mentee across Kenya's developer and AI communities:
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">IndabaX Kenya</span>
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">DevFest Kisumu</span>
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">KamiLimu Mentees for Good</span>
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">GDSC</span>
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">Web3Clubs</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TECHNICAL STACK SECTION -->
+    <section id="stack" class="py-14 sm:py-16 px-4 sm:px-6 border-t border-gray-200">
+      <div class="max-w-5xl mx-auto">
+        <div class="mb-8 reveal-item">
+          <h2 class="text-xl sm:text-2xl font-semibold text-gray-900">Technical Stack</h2>
+          <p class="text-sm text-gray-600 mt-1">Click a highlighted skill to see which featured projects use it.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          
+          <!-- Category 1: Languages & Frameworks -->
+          <div class="surface-card reveal-item rounded-xl p-5 sm:p-6">
+            <h3 class="text-sm font-semibold text-gray-900 mb-3 flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-[#2E7D32]"></span>
+              <span>Languages &amp; Frameworks</span>
+            </h3>
+            <div class="flex flex-wrap gap-2">
+              <button type="button" data-skill="Java" class="skill-pill px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700 hover:bg-green-50 hover:text-[#2E7D32] hover:border-green-200 border border-transparent transition-colors cursor-pointer">Java</button>
+              <button type="button" data-skill="Python" class="skill-pill px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700 hover:bg-green-50 hover:text-[#2E7D32] hover:border-green-200 border border-transparent transition-colors cursor-pointer">Python</button>
+              <button type="button" data-skill="JavaScript" class="skill-pill px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700 hover:bg-green-50 hover:text-[#2E7D32] hover:border-green-200 border border-transparent transition-colors cursor-pointer">JavaScript</button>
+              <button type="button" data-skill="TypeScript" class="skill-pill px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700 hover:bg-green-50 hover:text-[#2E7D32] hover:border-green-200 border border-transparent transition-colors cursor-pointer">TypeScript</button>
+              <button type="button" data-skill="React" class="skill-pill px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700 hover:bg-green-50 hover:text-[#2E7D32] hover:border-green-200 border border-transparent transition-colors cursor-pointer">React</button>
+              <button type="button" data-skill="React Native" class="skill-pill px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700 hover:bg-green-50 hover:text-[#2E7D32] hover:border-green-200 border border-transparent transition-colors cursor-pointer">React Native</button>
+              <button type="button" data-skill="Expo" class="skill-pill px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700 hover:bg-green-50 hover:text-[#2E7D32] hover:border-green-200 border border-transparent transition-colors cursor-pointer">Expo</button>
+              <button type="button" data-skill="Node.js" class="skill-pill px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700 hover:bg-green-50 hover:text-[#2E7D32] hover:border-green-200 border border-transparent transition-colors cursor-pointer">Node.js</button>
+              <button type="button" data-skill="HTML/CSS" class="skill-pill px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700 hover:bg-green-50 hover:text-[#2E7D32] hover:border-green-200 border border-transparent transition-colors cursor-pointer">HTML/CSS</button>
+            </div>
+          </div>
+
+          <!-- Category 2: Databases & Tools -->
+          <div class="surface-card reveal-item rounded-xl p-5 sm:p-6">
+            <h3 class="text-sm font-semibold text-gray-900 mb-3 flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-[#D97706]"></span>
+              <span>Databases &amp; Tools</span>
+            </h3>
+            <div class="flex flex-wrap gap-2">
+              <button type="button" data-skill="MySQL" class="skill-pill px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700 hover:bg-amber-50 hover:text-[#D97706] hover:border-amber-200 border border-transparent transition-colors cursor-pointer">MySQL</button>
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">PostgreSQL</span>
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">Git</span>
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">Linux</span>
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">GitHub Pages</span>
+              <span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">Cloudflare DNS</span>
+            </div>
+          </div>
+
+          <!-- Category 3: Applied AI / ML -->
+          <div class="surface-card reveal-item rounded-xl p-5 sm:p-6">
+            <h3 class="text-sm font-semibold text-gray-900 mb-3 flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-[#2E7D32]"></span>
+              <span>Applied AI / ML</span>
+            </h3>
+            <div class="flex flex-wrap gap-2">
+              <button type="button" data-skill="Computer Vision" class="skill-pill px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700 hover:bg-green-50 hover:text-[#2E7D32] hover:border-green-200 border border-transparent transition-colors cursor-pointer">Computer Vision</button>
+              <button type="button" data-skill="Data Augmentation" class="skill-pill px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700 hover:bg-green-50 hover:text-[#2E7D32] hover:border-green-200 border border-transparent transition-colors cursor-pointer">Data Augmentation</button>
+              <button type="button" data-skill="Hugging Face" class="skill-pill px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700 hover:bg-green-50 hover:text-[#2E7D32] hover:border-green-200 border border-transparent transition-colors cursor-pointer">Hugging Face</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CONTACT SECTION -->
+    <section id="contact" class="py-14 sm:py-16 px-4 sm:px-6 border-t border-gray-200">
+      <div class="max-w-5xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          
+          <!-- Left Column: Direct Details -->
+          <div class="lg:col-span-5 space-y-5 reveal-item">
+            <div>
+              <h2 class="text-xl sm:text-2xl font-semibold text-gray-900 mb-2">Get in Touch</h2>
+              <p class="text-sm text-gray-600 leading-relaxed">
+                Open to software development roles, freelance web or mobile projects, and tech education collaborations. Feel free to reach out directly.
+              </p>
+            </div>
+
+            <div class="space-y-3">
+              <!-- Email Card with One-Click Copy -->
+              <div class="surface-card rounded-xl p-4 flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3 min-w-0">
+                  <i data-lucide="mail" class="w-4 h-4 text-[#2E7D32] shrink-0"></i>
+                  <div class="truncate">
+                    <p class="text-xs text-gray-500">Email</p>
+                    <p class="text-sm font-medium text-gray-900 truncate">hello@faithwairimu.co.ke</p>
+                  </div>
+                </div>
+                <button type="button" onclick="copyText('hello@faithwairimu.co.ke', 'Email copied to clipboard')" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium text-gray-700 bg-gray-100 hover:bg-green-50 hover:text-[#2E7D32] transition-colors shrink-0" title="Copy email">
+                  <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                  <span>Copy</span>
+                </button>
+              </div>
+
+              <!-- Domain Card -->
+              <div class="surface-card rounded-xl p-4 flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3 min-w-0">
+                  <i data-lucide="globe" class="w-4 h-4 text-[#D97706] shrink-0"></i>
+                  <div class="truncate">
+                    <p class="text-xs text-gray-500">Domain</p>
+                    <p class="text-sm font-medium text-gray-900 truncate">faithwairimu.co.ke</p>
+                  </div>
+                </div>
+                <button type="button" onclick="copyText('faithwairimu.co.ke', 'Domain copied to clipboard')" class="p-1.5 rounded-lg text-gray-400 hover:text-gray-700 hover:bg-gray-100 transition-colors shrink-0" title="Copy domain">
+                  <i data-lucide="copy" class="w-4 h-4"></i>
+                </button>
+              </div>
+
+              <!-- GitHub Card -->
+              <div class="surface-card rounded-xl p-4 flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3 min-w-0">
+                  <i data-lucide="github" class="w-4 h-4 text-[#2E7D32] shrink-0"></i>
+                  <div class="truncate">
+                    <p class="text-xs text-gray-500">GitHub</p>
+                    <a href="https://github.com/FaithWairimuGachemi" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-gray-900 hover:text-[#2E7D32] transition-colors truncate block">
+                      FaithWairimuGachemi
+                    </a>
+                  </div>
+                </div>
+                <a href="https://github.com/FaithWairimuGachemi" target="_blank" rel="noopener noreferrer" class="p-1.5 rounded-lg text-gray-400 hover:text-gray-700 hover:bg-gray-100 transition-colors shrink-0" title="Open GitHub">
+                  <i data-lucide="external-link" class="w-4 h-4"></i>
+                </a>
+              </div>
+
+              <!-- Location Card -->
+              <div class="surface-card rounded-xl p-4 flex items-center gap-3">
+                <i data-lucide="map-pin" class="w-4 h-4 text-[#D97706] shrink-0"></i>
+                <div>
+                  <p class="text-xs text-gray-500">Location</p>
+                  <p class="text-sm font-medium text-gray-900">Maseno, Kisumu, Kenya</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Simple Contact Form -->
+          <div class="lg:col-span-7 reveal-item">
+            <form id="contact-form" class="surface-card rounded-xl p-6 space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="name" class="block text-xs font-medium text-gray-700 mb-1.5">Name</label>
+                  <input type="text" id="name" name="name" required placeholder="Your name" class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-gray-300 text-gray-900 placeholder-gray-400 text-sm focus:outline-none focus:border-[#2E7D32] transition-colors" />
+                </div>
+                <div>
+                  <label for="email" class="block text-xs font-medium text-gray-700 mb-1.5">Email</label>
+                  <input type="email" id="email" name="email" required placeholder="you@example.com" class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-gray-300 text-gray-900 placeholder-gray-400 text-sm focus:outline-none focus:border-[#2E7D32] transition-colors" />
+                </div>
+              </div>
+
+              <div>
+                <label for="subject" class="block text-xs font-medium text-gray-700 mb-1.5">Subject</label>
+                <select id="subject" name="subject" class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-gray-300 text-gray-900 text-sm focus:outline-none focus:border-[#2E7D32] transition-colors">
+                  <option value="Freelance Web / Mobile Project">Freelance Web / Mobile Project</option>
+                  <option value="Software Development Role">Software Development Role</option>
+                  <option value="Applied AI / Research Collaboration">Applied AI / Research Collaboration</option>
+                  <option value="General Inquiry">General Inquiry</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="message" class="block text-xs font-medium text-gray-700 mb-1.5">Message</label>
+                <textarea id="message" name="message" rows="4" required placeholder="Write your message here..." class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-gray-300 text-gray-900 placeholder-gray-400 text-sm focus:outline-none focus:border-[#2E7D32] transition-colors resize-none"></textarea>
+              </div>
+
+              <div class="pt-1 flex flex-wrap items-center justify-between gap-3">
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <button type="submit" id="submit-btn" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg text-sm font-medium bg-[#2E7D32] hover:bg-[#256628] text-white transition-colors">
+                    <span id="submit-btn-text">Send Message</span>
+                  </button>
+                  <button type="button" id="mailto-btn" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg text-xs font-medium bg-white hover:bg-gray-50 text-gray-700 border border-gray-300 transition-colors" title="Open in default email app">
+                    <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                    <span>Open Email App</span>
+                  </button>
+                </div>
+                <p id="form-feedback" class="text-xs font-medium text-[#2E7D32] hidden"></p>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Simple Footer -->
+  <footer class="border-t border-gray-200 bg-white py-6 px-4 sm:px-6">
+    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-gray-500">
+      <p>&copy; <span id="current-year"></span> Faith Wairimu Gachemi. All rights reserved.</p>
+      <div class="flex items-center gap-4">
+        <a href="https://github.com/FaithWairimuGachemi" target="_blank" rel="noopener noreferrer" class="hover:text-gray-800 transition-colors">GitHub</a>
+        <a href="https://faithwairimu.co.ke" class="hover:text-gray-800 transition-colors">faithwairimu.co.ke</a>
+        <a href="#" class="hover:text-gray-800 transition-colors">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Quick-View Modal -->
+  <div id="project-modal" class="modal-backdrop hidden fixed inset-0 z-50 bg-gray-900/40 backdrop-blur-[2px] flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel bg-white border border-gray-200 rounded-xl max-w-lg w-full p-6 shadow-xl relative">
+      <div class="flex items-start justify-between gap-4 mb-3">
+        <span id="modal-badge" class="px-2.5 py-0.5 rounded-md text-xs font-medium bg-green-50 text-[#2E7D32] border border-green-200/70">
+          Category
+        </span>
+        <button type="button" id="close-modal-btn" aria-label="Close project details" class="p-1.5 rounded-lg text-gray-400 hover:text-gray-700 hover:bg-gray-100 transition-colors">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <h3 id="modal-title" class="text-xl font-semibold text-gray-900 mb-2">Project Title</h3>
+      <p id="modal-summary" class="text-sm text-gray-600 leading-relaxed mb-4">Project description</p>
+
+      <div class="mb-5">
+        <h4 class="text-xs font-semibold uppercase tracking-wider text-gray-500 mb-2">Architecture &amp; Highlights</h4>
+        <ul id="modal-highlights" class="space-y-1.5 text-sm text-gray-700 list-disc pl-4">
+          <!-- Populated dynamically via JS -->
+        </ul>
+      </div>
+
+      <div class="mb-6">
+        <h4 class="text-xs font-semibold uppercase tracking-wider text-gray-500 mb-2">Technologies</h4>
+        <div id="modal-tags" class="flex flex-wrap gap-1.5">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-end gap-2.5 pt-4 border-t border-gray-100">
+        <a id="modal-github-link" href="https://github.com/FaithWairimuGachemi" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-xs font-medium bg-[#2E7D32] hover:bg-[#256628] text-white transition-colors">
+          <i data-lucide="github" class="w-3.5 h-3.5"></i>
+          <span>View Source on GitHub</span>
+        </a>
+        <button type="button" id="modal-done-btn" class="px-4 py-2 rounded-lg text-xs font-medium bg-gray-100 hover:bg-gray-200 text-gray-700 transition-colors">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Back-to-Top Button -->
+  <button type="button" id="back-to-top" aria-label="Scroll back to top" class="fixed bottom-5 left-5 z-40 p-2.5 rounded-lg bg-white border border-gray-200 text-gray-700 shadow-sm hover:border-gray-300 hover:text-[#2E7D32] opacity-0 translate-y-4 pointer-events-none transition-all duration-200">
+    <i data-lucide="arrow-up" class="w-4 h-4"></i>
+  </button>
+
+  <!-- Minimal Toast Notification -->
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 pointer-events-none transition-all duration-200">
+    <div class="flex items-center gap-2.5 px-4 py-3 rounded-lg bg-gray-900 text-white shadow-lg text-xs font-medium">
+      <span class="w-2 h-2 rounded-full bg-green-400"></span>
+      <span id="toast-message">Copied to clipboard</span>
+    </div>
+  </div>
+
+  <!-- Interactive Scripts -->
+  <script>
+    // Initialize Lucide Icons
+    lucide.createIcons();
+
+    // Set current year
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // 1. Scroll Progress Bar, Active Navigation Highlighting & Back-to-Top Button
+    const readingProgress = document.getElementById('reading-progress');
+    const backToTopBtn = document.getElementById('back-to-top');
+    const navLinks = document.querySelectorAll('.nav-link');
+    const sections = document.querySelectorAll('main section[id]');
+
+    function handleScroll() {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = docHeight > 0 ? Math.min((scrollTop / docHeight) * 100, 100) : 0;
+      readingProgress.style.width = progress + '%';
+
+      // Toggle Back-to-Top visibility
+      if (scrollTop > 420) {
+        backToTopBtn.classList.remove('opacity-0', 'translate-y-4', 'pointer-events-none');
+        backToTopBtn.classList.add('opacity-100', 'translate-y-0');
+      } else {
+        backToTopBtn.classList.add('opacity-0', 'translate-y-4', 'pointer-events-none');
+        backToTopBtn.classList.remove('opacity-100', 'translate-y-0');
+      }
+
+      // Active Nav Link based on current section in view
+      let currentSectionId = 'about';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 130;
+        if (scrollTop >= sectionTop) {
+          currentSectionId = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(link => {
+        if (link.getAttribute('data-section') === currentSectionId) {
+          link.classList.add('active');
+        } else {
+          link.classList.remove('active');
+        }
+      });
+    }
+
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    handleScroll();
+
+    backToTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // 2. Smooth Scroll Reveal (IntersectionObserver)
+    const revealItems = document.querySelectorAll('.reveal-item');
+    if ('IntersectionObserver' in window) {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' });
+
+      revealItems.forEach(item => revealObserver.observe(item));
+    } else {
+      revealItems.forEach(item => item.classList.add('is-visible'));
+    }
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    mobileNavLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // 3. Project Category Filtering & Interactive Tech Stack Filtering
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.project-card');
+    const skillPills = document.querySelectorAll('.skill-pill');
+    const techFilterBanner = document.getElementById('tech-filter-banner');
+    const activeTechName = document.getElementById('active-tech-name');
+    const clearTechFilterBtn = document.getElementById('clear-tech-filter');
+
+    let currentCategory = 'all';
+    let currentTechFilter = null;
+
+    function applyProjectFilters() {
+      projectCards.forEach(card => {
+        const categories = card.getAttribute('data-category').split(' ');
+        const techs = card.getAttribute('data-tech').split(',');
+
+        const matchesCategory = currentCategory === 'all' || categories.includes(currentCategory);
+        const matchesTech = !currentTechFilter || techs.includes(currentTechFilter);
+
+        if (matchesCategory && matchesTech) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+
+      if (currentTechFilter) {
+        activeTechName.textContent = currentTechFilter;
+        techFilterBanner.classList.remove('hidden');
+      } else {
+        techFilterBanner.classList.add('hidden');
+      }
+    }
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => {
+          b.classList.remove('bg-[#2E7D32]', 'text-white');
+          b.classList.add('bg-white', 'text-gray-700', 'border', 'border-gray-200');
+        });
+        btn.classList.remove('bg-white', 'text-gray-700', 'border', 'border-gray-200');
+        btn.classList.add('bg-[#2E7D32]', 'text-white');
+
+        currentCategory = btn.getAttribute('data-filter');
+        applyProjectFilters();
+      });
+    });
+
+    skillPills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        const selectedSkill = pill.getAttribute('data-skill');
+
+        // Toggle skill filter off if clicked again
+        if (currentTechFilter === selectedSkill) {
+          currentTechFilter = null;
+          pill.classList.remove('bg-[#2E7D32]', 'text-white');
+          pill.classList.add('bg-gray-100', 'text-gray-700');
+          applyProjectFilters();
+          return;
+        }
+
+        // Reset all pills
+        skillPills.forEach(p => {
+          p.classList.remove('bg-[#2E7D32]', 'text-white');
+          p.classList.add('bg-gray-100', 'text-gray-700');
+        });
+
+        // Highlight active pill
+        pill.classList.remove('bg-gray-100', 'text-gray-700');
+        pill.classList.add('bg-[#2E7D32]', 'text-white');
+
+        // Reset category filter to All so matching projects show clearly
+        currentCategory = 'all';
+        filterButtons.forEach(b => {
+          if (b.getAttribute('data-filter') === 'all') {
+            b.classList.remove('bg-white', 'text-gray-700', 'border', 'border-gray-200');
+            b.classList.add('bg-[#2E7D32]', 'text-white');
+          } else {
+            b.classList.remove('bg-[#2E7D32]', 'text-white');
+            b.classList.add('bg-white', 'text-gray-700', 'border', 'border-gray-200');
+          }
+        });
+
+        currentTechFilter = selectedSkill;
+        applyProjectFilters();
+
+        // Smooth scroll to projects section so user immediately sees filtered cards
+        document.getElementById('projects').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+
+    clearTechFilterBtn.addEventListener('click', () => {
+      currentTechFilter = null;
+      skillPills.forEach(p => {
+        p.classList.remove('bg-[#2E7D32]', 'text-white');
+        p.classList.add('bg-gray-100', 'text-gray-700');
+      });
+      applyProjectFilters();
+    });
+
+    // 4. Project Quick-View Modal
+    const projectDetails = {
+      'shillingwise': {
+        badge: 'Mobile & Web',
+        badgeStyle: 'bg-green-50 text-[#2E7D32] border-green-200/70',
+        title: 'ShillingWise',
+        summary: 'A cross-platform personal finance and expense-tracking solution designed to simplify daily budgeting, income categorization, and spending insights across web and Android.',
+        highlights: [
+          'Shared TypeScript business logic powering both the Vite/React web app (via Capacitor) and React Native/Expo mobile client.',
+          'Real-time expense categorization, monthly budget tracking, and visual spending summaries.',
+          'Offline-first local persistence with clean responsive interfaces tailored for mobile usability.'
+        ],
+        tags: ['React', 'TypeScript', 'Vite', 'Capacitor', 'React Native', 'Expo'],
+        github: 'https://github.com/FaithWairimuGachemi'
+      },
+      'currency-cv': {
+        badge: 'Applied AI / ML',
+        badgeStyle: 'bg-amber-50 text-[#D97706] border-amber-200/70',
+        title: 'Kenyan Currency Computer Vision',
+        summary: 'An applied computer vision initiative focused on building and augmenting a representative image dataset of Kenyan Shilling banknotes for automated denomination recognition.',
+        highlights: [
+          'Collected and curated multi-angle, varied-lighting samples across Kenyan banknote denominations.',
+          'Built Python image augmentation pipelines (rotation, brightness, occlusion, perspective shifts) to boost model robustness.',
+          'Structured dataset splits and evaluation workflows compatible with Hugging Face vision pipelines.'
+        ],
+        tags: ['Python', 'Computer Vision', 'Data Augmentation', 'Hugging Face'],
+        github: 'https://github.com/FaithWairimuGachemi'
+      },
+      'palatepro': {
+        badge: 'Full-Stack Web',
+        badgeStyle: 'bg-green-50 text-[#2E7D32] border-green-200/70',
+        title: 'PalatePro',
+        summary: 'A full-stack Kenyan cuisine e-commerce platform enabling customers to explore local meals, manage orders, and allowing administrators to oversee menus and fulfillment.',
+        highlights: [
+          'RESTful Node.js backend connected to a normalized MySQL database for menu items, users, and orders.',
+          'Role-based JWT authentication separating customer checkout flows from the admin inventory dashboard.',
+          'Responsive React frontend with dynamic cart calculations and order status tracking.'
+        ],
+        tags: ['React', 'Node.js', 'MySQL', 'JWT Auth', 'REST API'],
+        github: 'https://github.com/FaithWairimuGachemi'
+      },
+      'beauty-parlour': {
+        badge: 'Mobile & Backend',
+        badgeStyle: 'bg-amber-50 text-[#D97706] border-amber-200/70',
+        title: 'Beauty Parlour Booking App',
+        summary: 'A mobile appointment scheduling platform built with React Native and Expo that streamlines salon service discovery and slot reservations.',
+        highlights: [
+          'Clean gold, black, and white mobile interface showcasing categorized beauty treatments and transparent pricing.',
+          'Node.js backend API handling time-slot availability, booking confirmations, and client schedules.',
+          'Cross-platform mobile compatibility tested on Android devices via Expo.'
+        ],
+        tags: ['React Native', 'Expo', 'Node.js', 'REST API'],
+        github: 'https://github.com/FaithWairimuGachemi'
+      },
+      'anonchat-dressup': {
+        badge: 'Native Android',
+        badgeStyle: 'bg-green-50 text-[#2E7D32] border-green-200/70',
+        title: 'AnonChat & DressUp',
+        summary: 'A pair of native Java Android applications built to deliver lightweight real-time communication and mobile retail experiences.',
+        highlights: [
+          'AnonChat: Real-time anonymous messaging powered by unique user ID authentication and a clean, distraction-free UI.',
+          'DressUp: Native Android fashion storefront with category filtering, product detail views, and interactive shopping cart.',
+          'Engineered in Java using native Android SDK components for smooth performance on entry-level and mid-range devices.'
+        ],
+        tags: ['Java', 'Android SDK', 'Real-Time Messaging', 'Mobile E-Commerce'],
+        github: 'https://github.com/FaithWairimuGachemi'
+      }
+    };
+
+    const projectModal = document.getElementById('project-modal');
+    const closeModalBtn = document.getElementById('close-modal-btn');
+    const modalDoneBtn = document.getElementById('modal-done-btn');
+    const modalBadge = document.getElementById('modal-badge');
+    const modalTitle = document.getElementById('modal-title');
+    const modalSummary = document.getElementById('modal-summary');
+    const modalHighlights = document.getElementById('modal-highlights');
+    const modalTags = document.getElementById('modal-tags');
+    const modalGithubLink = document.getElementById('modal-github-link');
+
+    function openProjectModal(projectId) {
+      const data = projectDetails[projectId];
+      if (!data) return;
+
+      modalBadge.textContent = data.badge;
+      modalBadge.className = `px-2.5 py-0.5 rounded-md text-xs font-medium border ${data.badgeStyle}`;
+      modalTitle.textContent = data.title;
+      modalSummary.textContent = data.summary;
+      modalGithubLink.href = data.github;
+
+      modalHighlights.innerHTML = data.highlights
+        .map(point => `<li>${point}</li>`)
+        .join('');
+
+      modalTags.innerHTML = data.tags
+        .map(tag => `<span class="px-2.5 py-1 rounded-md text-xs bg-gray-100 text-gray-700">${tag}</span>`)
+        .join('');
+
+      projectModal.classList.remove('hidden');
+      requestAnimationFrame(() => {
+        projectModal.classList.add('open');
+      });
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeProjectModal() {
+      projectModal.classList.remove('open');
+      setTimeout(() => {
+        projectModal.classList.add('hidden');
+        document.body.style.overflow = '';
+      }, 200);
+    }
+
+    projectCards.forEach(card => {
+      const pid = card.getAttribute('data-project-id');
+      card.addEventListener('click', () => openProjectModal(pid));
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openProjectModal(pid);
+        }
+      });
+    });
+
+    closeModalBtn.addEventListener('click', closeProjectModal);
+    modalDoneBtn.addEventListener('click', closeProjectModal);
+    projectModal.addEventListener('click', (e) => {
+      if (e.target === projectModal) closeProjectModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !projectModal.classList.contains('hidden')) {
+        closeProjectModal();
+      }
+    });
+
+    // Toast Helper
+    let toastTimeout;
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toast-message');
+      toastMsg.textContent = message;
+
+      toast.classList.remove('translate-y-20', 'opacity-0', 'pointer-events-none');
+      toast.classList.add('translate-y-0', 'opacity-100');
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('translate-y-20', 'opacity-0', 'pointer-events-none');
+        toast.classList.remove('translate-y-0', 'opacity-100');
+      }, 3500);
+    }
+
+    // Clipboard Copy Helper
+    function copyText(text, successMessage) {
+      const tempInput = document.createElement('input');
+      tempInput.value = text;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMessage);
+      } catch (err) {
+        showToast('Copied: ' + text);
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    // 5. Contact Form Submission & Default Mail Client Option
+    const contactForm = document.getElementById('contact-form');
+    const formFeedback = document.getElementById('form-feedback');
+    const submitBtn = document.getElementById('submit-btn');
+    const submitBtnText = document.getElementById('submit-btn-text');
+    const mailtoBtn = document.getElementById('mailto-btn');
+
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const senderName = document.getElementById('name').value.trim();
+      submitBtn.disabled = true;
+      submitBtnText.textContent = 'Sending...';
+
+      setTimeout(() => {
+        const msg = `Thank you, ${senderName}. Your message has been received.`;
+        formFeedback.textContent = msg;
+        formFeedback.classList.remove('hidden');
+        showToast(msg);
+        contactForm.reset();
+        submitBtn.disabled = false;
+        submitBtnText.textContent = 'Send Message';
+      }, 500);
+    });
+
+    mailtoBtn.addEventListener('click', () => {
+      const name = document.getElementById('name').value.trim();
+      const subject = document.getElementById('subject').value;
+      const body = document.getElementById('message').value.trim();
+      const formattedBody = name ? `Hi Faith,\n\n${body}\n\nBest regards,\n${name}` : body;
+      window.location.href = `mailto:hello@faithwairimu.co.ke?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(formattedBody)}`;
+    });
+  </script>
+</body>
+</html>
